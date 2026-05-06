@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#3a2520" />
+<meta property="og:title" content="Política de privacidad — Cafeteros" />
+<meta property="og:description" content="Cafeteros es una app local. No recopilamos datos personales." />
+<meta property="og:type" content="website" />
+<title>Política de privacidad — Cafeteros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf6f1;
+    --fg: #1f1411;
+    --muted: #6f4530;
+    --accent: #3a2520;
+    --card: #ffffff;
+    --border: #f3ead9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1f1411;
+      --fg: #f3ead9;
+      --muted: #c08e54;
+      --accent: #d4b27e;
+      --card: #3a2520;
+      --border: #54342a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(at 8% 0%, rgba(192, 142, 84, 0.10) 0px, transparent 55%),
+      radial-gradient(at 92% 100%, rgba(140, 90, 57, 0.10) 0px, transparent 55%);
+    pointer-events: none;
+    z-index: -1;
+  }
+  header {
+    padding: 48px 24px 16px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .logo {
+    width: 80px; height: 80px;
+    margin: 0 auto 16px;
+    display: block;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(58,37,32,0.12);
+  }
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    margin: 0 0 4px;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+  }
+  .subtitle { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif;
+    margin-top: 36px;
+    font-size: 1.4rem;
+    color: var(--accent);
+  }
+  h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    color: var(--accent);
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .card.highlight {
+    background: linear-gradient(135deg, var(--card), var(--bg));
+    border-left: 4px solid #10b981;
+  }
+  ul li { margin: 6px 0; }
+  code {
+    background: var(--border);
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.9em;
+  }
+  a {
+    color: var(--accent);
+    font-weight: 500;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 24px 24px 48px;
+    border-top: 1px solid var(--border);
+  }
+  .lang-switch {
+    text-align: center;
+    margin: 24px 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .lang-switch a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-label="Cafeteros">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#8c5a39"/>
+        <stop offset="100%" stop-color="#3a2520"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" rx="96" fill="url(#g)"/>
+    <g fill="none" stroke="#faf6f1" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M120 220 h220 v100 a90 90 0 0 1 -90 90 h-40 a90 90 0 0 1 -90 -90 z"/>
+      <path d="M340 240 h30 a50 50 0 0 1 0 100 h-30"/>
+      <path d="M170 130 q15 20 0 40 q-15 20 0 40"/>
+      <path d="M230 130 q15 20 0 40 q-15 20 0 40"/>
+      <path d="M290 130 q15 20 0 40 q-15 20 0 40"/>
+    </g>
+  </svg>
+  <h1>Política de privacidad</h1>
+  <p class="subtitle">Cafeteros · diario de extracción de café</p>
+</header>
+
+<main>
+  <p class="lang-switch">
+    🇪🇸 Español ·
+    <a href="#en">English</a>
+  </p>
+
+  <div class="card highlight">
+    <strong>En una frase:</strong> Cafeteros es 100 % local. No recopilamos
+    ningún dato personal. Tus cafés, equipo, fotos y extracciones viven
+    únicamente en tu dispositivo.
+  </div>
+
+  <p><em>Última actualización: mayo 2026</em></p>
+
+  <h2>Qué información recopilamos</h2>
+  <p><strong>Ninguna.</strong> Cafeteros no envía datos a ningún servidor.
+  Toda la información que introduces se guarda localmente en el almacenamiento
+  privado de la aplicación dentro de tu dispositivo Android.</p>
+
+  <h2>Permisos que pedimos</h2>
+
+  <h3>📷 Cámara</h3>
+  <p>Necesaria para hacer fotos a las etiquetas de los paquetes de café (OCR
+  local con Tesseract) y a los propios cafés. Las imágenes se procesan y
+  almacenan exclusivamente en tu dispositivo. Nunca se suben a internet.</p>
+
+  <h3>📁 Almacenamiento</h3>
+  <p>Para crear y restaurar copias de seguridad en formato zip. El usuario
+  controla totalmente el archivo (lo descarga, lo guarda donde quiere, lo
+  comparte por su cuenta).</p>
+
+  <h2>Enlaces externos a terceros</h2>
+
+  <h3>🛒 Amazon Asociados</h3>
+  <p>La pestaña "Tienda" abre Amazon.es con el código de afiliado
+  <code>guillermohor-21</code>. Cuando pulsas un enlace, abandonas Cafeteros y
+  pasas a Amazon (app o web), donde se aplica
+  <a href="https://www.amazon.es/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank" rel="noopener">la política de privacidad de Amazon</a>.
+  Cafeteros <strong>no recibe información sobre tus compras</strong>; solo una
+  comisión agregada que Amazon paga directamente al desarrollador.</p>
+
+  <h3>💳 PayPal</h3>
+  <p>El botón "Invítame a un café" abre <code>paypal.me/guillermohor</code>.
+  Cualquier donación se rige por la política de privacidad de PayPal.</p>
+
+  <h2>Datos compartidos con Google Play</h2>
+  <p>Como cualquier app del Play Store, Google recibe métricas técnicas
+  agregadas (instalaciones, fallos, dispositivo). Cafeteros no añade ningún
+  identificador adicional.</p>
+
+  <h2>Niños y menores</h2>
+  <p>Cafeteros está dirigida a personas mayores de edad interesadas en café.
+  No recopilamos información de menores deliberadamente. Si crees que se ha
+  podido recoger información de un menor, contáctanos.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si actualizamos esta política, modificaremos la fecha al inicio del
+  documento y, si los cambios son sustanciales, lo anunciaremos en las notas
+  de versión de la app.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier consulta sobre esta política o sobre la app:</p>
+  <p>📧 <a href="mailto:guillermohor2@gmail.com">guillermohor2@gmail.com</a><br>
+  💻 <a href="https://github.com/guillermohor" target="_blank" rel="noopener">github.com/guillermohor</a></p>
+
+  <hr style="margin: 64px 0; border: 0; border-top: 1px solid var(--border);">
+
+  <a id="en"></a>
+  <h2>🇬🇧 Privacy policy (English)</h2>
+
+  <div class="card highlight">
+    <strong>In one sentence:</strong> Cafeteros is 100 % local. We do not
+    collect any personal data. Your coffees, equipment, photos and brews
+    live only on your device.
+  </div>
+
+  <p><em>Last updated: May 2026</em></p>
+
+  <h3>What we collect</h3>
+  <p><strong>Nothing.</strong> Cafeteros does not send data to any server.
+  All information is stored locally in the app's private storage on your
+  Android device.</p>
+
+  <h3>Permissions</h3>
+  <ul>
+    <li><strong>Camera</strong> — to scan coffee bag labels (offline OCR
+      with Tesseract) and take photos of your coffees. Images stay on your
+      device.</li>
+    <li><strong>Storage</strong> — to create and restore zip backups
+      controlled by you.</li>
+  </ul>
+
+  <h3>Third-party links</h3>
+  <p>The "Store" tab opens Amazon.es with affiliate tag
+  <code>guillermohor-21</code>. The "Buy me a coffee" button opens PayPal.
+  Both are external services with their own privacy policies. Cafeteros
+  does not receive purchase information.</p>
+
+  <h3>Contact</h3>
+  <p>📧 <a href="mailto:guillermohor2@gmail.com">guillermohor2@gmail.com</a></p>
+</main>
+
+<footer>
+  Hecho con ☕ por <a href="https://github.com/guillermohor">@guillermohor</a><br>
+  <small>Esta página es código abierto en
+    <a href="https://github.com/guillermohor/cafeteros-privacy">guillermohor/cafeteros-privacy</a></small>
+</footer>
+</body>
+</html>
